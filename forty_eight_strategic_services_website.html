@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FortyEight Strategic Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+<header class="bg-green-900 text-white p-6 text-center">
+  <h1 class="text-3xl font-bold">FortyEight Strategic Services</h1>
+  <p class="mt-2">Integrated Security Solutions for High-Risk Mining Environments</p>
+  <button onclick="toggleDarkMode()" class="mt-4 px-4 py-2 bg-white text-green-900 rounded">Toggle Dark Mode</button>
+</header>
+
+<nav class="bg-green-700 text-white p-4 flex justify-center space-x-6 sticky top-0">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#approach">Approach</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="p-10 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">About Us</h2>
+    <p>FortyEight Strategic Services (Pty) Ltd delivers integrated, ethical, and technology-driven security solutions for high-risk mining environments. Our approach combines advanced surveillance, intelligence-led operations, and community engagement.</p>
+  </div>
+</section>
+
+<section id="services" class="p-10 bg-gray-100 dark:bg-gray-800 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6">Our Services</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow">
+        <h3 class="font-bold">Security Strategy Design</h3>
+        <p>System-level strategies addressing illegal mining and risk.</p>
+      </div>
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow">
+        <h3 class="font-bold">Technology Integration</h3>
+        <p>Drones, AI surveillance, and real-time monitoring.</p>
+      </div>
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow">
+        <h3 class="font-bold">Intelligence & Risk Analysis</h3>
+        <p>Data-driven threat detection and hotspot mapping.</p>
+      </div>
+      <div class="p-6 bg-white dark:bg-gray-700 rounded-xl shadow">
+        <h3 class="font-bold">Community Engagement</h3>
+        <p>Building trust and reducing illegal mining drivers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="p-10 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">Our Approach</h2>
+    <ul class="space-y-2">
+      <li>🛡️ Physical & Technological Security</li>
+      <li>🧠 Intelligence-Led Operations</li>
+      <li>🤝 Community Engagement</li>
+      <li>⚖️ Governance & Compliance</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="p-10 bg-gray-100 dark:bg-gray-800 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">Sishen Security Pilot</h2>
+    <p>Our MVP demonstrates how integrated security reduces illegal mining and improves stability.</p>
+  </div>
+</section>
+
+<section id="contact" class="p-10 opacity-0 translate-y-10 transition-all duration-700">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">Contact</h2>
+    <p>Email: info@fortyeightstrategic.co.za</p>
+    <p>Phone: +27 12 000 0000</p>
+  </div>
+</section>
+
+<footer class="bg-green-900 text-white text-center p-6">
+  <p>&copy; 2026 FortyEight Strategic Services</p>
+</footer>
+
+<script>
+  function toggleDarkMode() {
+    document.documentElement.classList.toggle('dark');
+  }
+
+  const sections = document.querySelectorAll("section");
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove("opacity-0", "translate-y-10");
+      }
+    });
+  }, { threshold: 0.1 });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
